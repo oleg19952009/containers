@@ -23,7 +23,7 @@ test('Повторное добавление', () => {
 
 test('Объект класса не Character не добавится', () => {
 	const team = new Team();
-	team.add({ '222': 'g', '444': 'ddd' });
+	team.add({ '222': 'g', '333': 'ddd' });
 	expect(team.members.size).toBe(0);
 });
 
